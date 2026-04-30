@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Małgorzata Jochaniak | Trener Open Global</title>
+    <meta
+      name="description"
+      content="Trener Open Global. NLP, autentyczne przywództwo i AI w zarządzaniu, dla liderów i zespołów w transformacji"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              navy: { DEFAULT: '#1B284E', dark: '#141E3C', mid: '#505872' },
+              gold: { DEFAULT: '#C9A84C', soft: '#E8D9A4' },
+              beige: { DEFAULT: '#F5F2EB', deep: '#EBE6D9' },
+            },
+            fontFamily: {
+              sans: ['"Lexend Deca"', 'system-ui', 'sans-serif'],
+              serif: ['"Cormorant Garamond"', 'serif'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: 'Lexend Deca', system-ui, sans-serif;
+        color: #1b284e;
+      }
+      .caption {
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: #c9a84c;
+      }
+      .h-display {
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 500;
+        line-height: 1.05;
+        letter-spacing: -0.01em;
+      }
+      .border-gold-mark::before {
+        content: '';
+        display: inline-block;
+        width: 2.5rem;
+        height: 2px;
+        background: #c9a84c;
+        margin-right: 0.9rem;
+        vertical-align: middle;
+        margin-bottom: 0.25rem;
+      }
+      .photo-mask {
+        clip-path: polygon(0 0, 100% 4%, 96% 100%, 4% 96%);
+      }
+      .grain::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background-image: radial-gradient(rgba(27, 40, 78, 0.04) 1px, transparent 1px);
+        background-size: 4px 4px;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body class="bg-beige antialiased">
+    <!-- ============================== NAV ============================== -->
+    <header class="absolute top-0 left-0 right-0 z-30">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-12">
+        <a href="#" class="flex items-center gap-3">
+          <img src="og-logo-white.png" alt="Open Global" class="h-9 w-auto" />
+        </a>
+        <nav class="hidden items-center gap-8 text-sm font-medium text-white/85 lg:flex">
+          <a href="#o-mnie" class="hover:text-gold transition">O mnie</a>
+          <a href="#specjalizacje" class="hover:text-gold transition">Specjalizacje</a>
+          <a href="#dla-kogo" class="hover:text-gold transition">Dla kogo</a>
+          <a href="#formaty" class="hover:text-gold transition">Jak pracujemy</a>
+          <a href="#realizacje" class="hover:text-gold transition">Realizacje</a>
+        </nav>
+        <a
+          href="#kontakt"
+          class="rounded-full border border-gold/70 bg-gold px-5 py-2 text-sm font-semibold text-navy transition hover:bg-transparent hover:text-gold"
+          >Zarezerwuj rozmowę</a
+        >
+      </div>
+    </header>
+
+    <!-- ============================== HERO ============================== -->
+    <section
+      class="relative overflow-hidden bg-navy-dark text-white"
+      style="background:
+        radial-gradient(1200px 600px at 80% -10%, rgba(201, 168, 76, 0.18), transparent),
+        radial-gradient(900px 600px at 0% 100%, rgba(80, 88, 114, 0.35), transparent),
+        #141E3C;"
+    >
+      <div
+        class="mx-auto grid max-w-7xl gap-12 px-6 pt-36 pb-24 lg:grid-cols-12 lg:gap-8 lg:px-12 lg:pt-44 lg:pb-32"
+      >
+        <!-- LEFT -->
+        <div class="lg:col-span-7">
+          <p class="caption mb-6">Trener Open Global &nbsp;/&nbsp; profil eksperta</p>
+          <h1 class="h-display text-[clamp(2.6rem,6vw,5.2rem)] text-white">
+            Małgorzata <br /><span class="text-gold italic">Jochaniak</span>
+          </h1>
+          <p class="mt-6 max-w-xl text-lg text-white/75">
+            Pracuję z liderami, zarządami i zespołami w transformacji. Łączę NLP, psychologię
+            biznesu i praktyczne wdrożenia AI w obszarach, w których organizacja podejmuje
+            kierunkowe decyzje
+          </p>
+          <div
+            class="mt-10 flex flex-wrap items-center gap-4 text-sm uppercase tracking-wider text-white/70"
+          >
+            <span class="rounded-full border border-white/20 px-4 py-2">NLP, master practitioner</span>
+            <span class="rounded-full border border-white/20 px-4 py-2">AI w zarządzaniu</span>
+            <span class="rounded-full border border-white/20 px-4 py-2">Autentyczne przywództwo</span>
+          </div>
+          <div class="mt-12 flex flex-wrap gap-4">
+            <a
+              href="#kontakt"
+              class="rounded-full bg-gold px-7 py-3 font-semibold text-navy-dark transition hover:bg-gold-soft"
+              >Umów konsultację</a
+            >
+            <a
+              href="#o-mnie"
+              class="rounded-full border border-white/30 px-7 py-3 font-semibold text-white transition hover:border-gold hover:text-gold"
+              >Zobacz zakres współpracy</a
+            >
+          </div>
+        </div>
+        <!-- RIGHT -->
+        <div class="lg:col-span-5">
+          <figure class="relative">
+            <div
+              class="absolute -top-6 -right-6 h-40 w-40 rounded-full bg-gold/20 blur-3xl"
+            ></div>
+            <div class="relative">
+              <div class="absolute -inset-2 rounded-[28px] bg-gold/30 blur-md"></div>
+              <div class="relative aspect-[4/5] overflow-hidden rounded-[24px] border border-gold/40">
+                <img src="trainer.jpg" alt="Małgorzata Jochaniak" class="h-full w-full object-cover" />
+              </div>
+            </div>
+            <figcaption
+              class="mt-5 flex items-center justify-between text-xs uppercase tracking-widest text-white/60"
+            >
+              <span>Prezeska Open Global</span>
+              <span class="font-mono">01 / 07</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+      <!-- bottom strip -->
+      <div class="border-t border-white/10 bg-navy-dark/70">
+        <div
+          class="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-6 py-6 text-center text-xs uppercase tracking-widest text-white/55 sm:grid-cols-4 lg:px-12"
+        >
+          <span>Setki przeszkolonych liderów</span>
+          <span>Polska, Hiszpania, online</span>
+          <span>NLP, FACET5, Graves</span>
+          <span>Pod parasolem Open Global</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== O MNIE ============================== -->
+    <section id="o-mnie" class="relative bg-beige py-28">
+      <div class="mx-auto grid max-w-7xl gap-16 px-6 lg:grid-cols-12 lg:gap-12 lg:px-12">
+        <div class="lg:col-span-5">
+          <p class="caption">02 / O mnie</p>
+          <h2 class="h-display mt-4 text-[clamp(2rem,4vw,3.4rem)] text-navy-dark">
+            Wspieram liderów <br />i organizacje w transformacji
+          </h2>
+          <blockquote
+            class="mt-8 border-l-2 border-gold pl-6 font-serif text-2xl leading-snug font-light italic text-navy"
+          >
+            „Nie szukam tego, czego komuś brakuje. Szukam tego, co zostało przygaszone, i pomagam to
+            wydobyć”.
+          </blockquote>
+        </div>
+        <div class="space-y-5 text-[1.0625rem] leading-[1.75] text-navy/85 lg:col-span-7">
+          <p>
+            Od kilkunastu lat prowadzę szkolenia, doradztwo i procesy mentoringowe dla liderów,
+            zarządów i zespołów w transformacji. Jako prezeska Open Global łączę pracę z biznesem
+            B2B z indywidualnym mentoringiem dla menedżerów wyższego szczebla.
+          </p>
+          <p>
+            W warsztacie sięgam po narzędzia, które przez lata przepracowałam, NLP, model Gravesa,
+            FACET5, pracę z linią czasu. Nie po to, żeby kogoś sklasyfikować, ale żeby pomóc Ci
+            usłyszeć siebie i swój zespół.
+          </p>
+          <p>
+            Od dwóch lat konsekwentnie łączę klasyczne narzędzia rozwojowe z praktycznym
+            zastosowaniem AI w zarządzaniu. Lider, który dzisiaj nie rozumie roli sztucznej
+            inteligencji w organizacji, jutro może mieć trudność w rozumieniu własnego biznesu.
+          </p>
+          <ul class="flex flex-wrap gap-3 pt-3">
+            <li class="border border-navy/15 px-4 py-2 text-xs uppercase tracking-widest">
+              Master Practitioner NLP
+            </li>
+            <li class="border border-navy/15 px-4 py-2 text-xs uppercase tracking-widest">FACET5</li>
+            <li class="border border-navy/15 px-4 py-2 text-xs uppercase tracking-widest">
+              Model Gravesa
+            </li>
+            <li class="border border-navy/15 px-4 py-2 text-xs uppercase tracking-widest">
+              Praca z linią czasu
+            </li>
+            <li class="border border-navy/15 px-4 py-2 text-xs uppercase tracking-widest">
+              Warsztaty rezydencyjne, Hiszpania
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SPECJALIZACJE ============================== -->
+    <section id="specjalizacje" class="bg-navy-dark py-28 text-white">
+      <div class="mx-auto max-w-7xl px-6 lg:px-12">
+        <div class="grid items-end gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <p class="caption">03 / Specjalizacje</p>
+            <h2 class="h-display mt-4 text-[clamp(2rem,4vw,3.4rem)] text-white">
+              Cztery obszary <span class="text-gold italic">mojej praktyki</span>
+            </h2>
+          </div>
+          <p class="text-white/65 lg:col-span-5">
+            Dwie dekady praktyki, kilkaset zrealizowanych projektów, klienci powracający w kolejnych
+            etapach rozwoju organizacji
+          </p>
+        </div>
+
+        <div class="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          <article class="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-8 transition hover:border-gold/60">
+            <span class="font-mono text-xs text-gold">01</span>
+            <h3 class="mt-4 text-xl font-semibold">NLP w praktyce zarządzania</h3>
+            <p class="mt-3 text-sm text-white/70">
+              Praca nad językiem przywództwa, trudnymi rozmowami i komunikacyjnym wpływem lidera na
+              zespół
+            </p>
+          </article>
+          <article class="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-8 transition hover:border-gold/60">
+            <span class="font-mono text-xs text-gold">02</span>
+            <h3 class="mt-4 text-xl font-semibold">AI w zarządzaniu</h3>
+            <p class="mt-3 text-sm text-white/70">
+              Praktyczne wdrożenie narzędzi sztucznej inteligencji w pracy menedżera, od decyzji
+              strategicznych po codzienne procesy
+            </p>
+          </article>
+          <article class="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-8 transition hover:border-gold/60">
+            <span class="font-mono text-xs text-gold">03</span>
+            <h3 class="mt-4 text-xl font-semibold">Autentyczne przywództwo</h3>
+            <p class="mt-3 text-sm text-white/70">
+              Praca nad spójnością roli zawodowej z wartościami, stylem komunikacji i sposobem
+              obecności w zespole
+            </p>
+          </article>
+          <article class="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-8 transition hover:border-gold/60">
+            <span class="font-mono text-xs text-gold">04</span>
+            <h3 class="mt-4 text-xl font-semibold">Komunikacja zespołowa</h3>
+            <p class="mt-3 text-sm text-white/70">
+              Diagnostyka FACET5, model Gravesa, facylitacja procesów zespołowych oraz interwencje
+              w sytuacjach napięć i konfliktu
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== DLA KOGO ============================== -->
+    <section id="dla-kogo" class="bg-beige py-28">
+      <div class="mx-auto max-w-7xl px-6 lg:px-12">
+        <div class="grid gap-12 lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            <p class="caption">04 / Dla kogo</p>
+            <h2 class="h-display mt-4 text-[clamp(2rem,4vw,3.4rem)] text-navy-dark">
+              Z kim <br />pracuję
+            </h2>
+            <p class="mt-6 text-navy/70">
+              Trzy główne grupy odbiorców, którym dedykuję większość swojej praktyki doradczej
+              i szkoleniowej
+            </p>
+          </div>
+          <div class="grid gap-6 lg:col-span-7">
+            <div class="grid gap-1 border-t border-navy/10 pt-6">
+              <span class="font-mono text-xs text-gold">A</span>
+              <h3 class="text-2xl font-semibold text-navy-dark">Zarządy w transformacji</h3>
+              <p class="text-navy/70">
+                Sukcesja, fuzja, nowa strategia, zmiana modelu biznesowego. Wspieram zarządy
+                w decyzjach kierunkowych i procesie ich wdrażania w organizacji
+              </p>
+            </div>
+            <div class="grid gap-1 border-t border-navy/10 pt-6">
+              <span class="font-mono text-xs text-gold">B</span>
+              <h3 class="text-2xl font-semibold text-navy-dark">Menedżerowie wyższego szczebla</h3>
+              <p class="text-navy/70">
+                Indywidualny mentoring i sesje 1:1, zakończone konkretnym planem rozwoju w horyzoncie
+                90 i 180 dni
+              </p>
+            </div>
+            <div class="grid gap-1 border-t border-navy/10 pt-6">
+              <span class="font-mono text-xs text-gold">C</span>
+              <h3 class="text-2xl font-semibold text-navy-dark">Zespoły w kryzysie współpracy</h3>
+              <p class="text-navy/70">
+                Spadek efektywności, konflikt, kryzys komunikacji. Diagnostyka, interwencja
+                warsztatowa i plan działania na kolejne miesiące
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FORMATY ============================== -->
+    <section id="formaty" class="bg-beige-deep py-28">
+      <div class="mx-auto max-w-7xl px-6 lg:px-12">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <p class="caption">05 / Jak pracujemy</p>
+            <h2 class="h-display mt-4 text-[clamp(2rem,4vw,3.4rem)] text-navy-dark">
+              Cztery formaty <br /><span class="italic text-gold">współpracy</span>
+            </h2>
+          </div>
+          <p class="max-w-md text-navy/70">
+            Zaczynamy od briefu, wspólnie dobieramy odpowiednią formułę. Stronę organizacyjną
+            i logistyczną prowadzi zespół Open Global
+          </p>
+        </div>
+
+        <div class="mt-16 grid gap-px overflow-hidden rounded-3xl border border-navy/10 bg-navy/10 md:grid-cols-2">
+          <div class="bg-beige p-10">
+            <span class="font-mono text-xs text-gold">/01</span>
+            <h3 class="mt-3 text-2xl font-semibold text-navy-dark">Szkolenia otwarte i zamknięte</h3>
+            <p class="mt-3 text-navy/70">
+              Online i stacjonarnie, w formule od jednodniowych warsztatów po cykle wielomodułowe
+              dopasowane do potrzeb organizacji
+            </p>
+          </div>
+          <div class="bg-beige p-10">
+            <span class="font-mono text-xs text-gold">/02</span>
+            <h3 class="mt-3 text-2xl font-semibold text-navy-dark">Doradztwo dla zarządów</h3>
+            <p class="mt-3 text-navy/70">
+              Procesy doradcze trzy, sześć i dwunastomiesięczne, ze stałym rytmem spotkań i jasno
+              zdefiniowanymi kamieniami milowymi
+            </p>
+          </div>
+          <div class="bg-beige p-10">
+            <span class="font-mono text-xs text-gold">/03</span>
+            <h3 class="mt-3 text-2xl font-semibold text-navy-dark">Mentoring indywidualny 1:1</h3>
+            <p class="mt-3 text-navy/70">
+              Sesje cotygodniowe lub dwutygodniowe, dopasowane do indywidualnego rytmu pracy
+              i priorytetów uczestnika
+            </p>
+          </div>
+          <div class="bg-beige p-10">
+            <span class="font-mono text-xs text-gold">/04</span>
+            <h3 class="mt-3 text-2xl font-semibold text-navy-dark">Warsztaty rezydencyjne</h3>
+            <p class="mt-3 text-navy/70">
+              Pięciodniowe wyjazdy w Hiszpanii w kameralnych grupach, łączące pracę warsztatową
+              z głębokim procesem indywidualnym i rezydencyjną zmianą perspektywy
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== REALIZACJE ============================== -->
+    <section id="realizacje" class="bg-navy py-28 text-white">
+      <div class="mx-auto max-w-7xl px-6 lg:px-12">
+        <p class="caption">06 / Wybrane realizacje</p>
+        <h2 class="h-display mt-4 text-[clamp(2rem,4vw,3.4rem)] text-white">
+          Praktyka w liczbach
+        </h2>
+
+        <div class="mt-14 grid gap-12 md:grid-cols-3">
+          <div>
+            <div class="h-display text-6xl text-gold">500+</div>
+            <p class="mt-3 text-white/70">
+              Liderów i menedżerów uczestniczyło w moich szkoleniach i procesach mentoringowych
+              w ostatnich pięciu latach
+            </p>
+          </div>
+          <div>
+            <div class="h-display text-6xl text-gold">12</div>
+            <p class="mt-3 text-white/70">
+              Edycji warsztatów rezydencyjnych w Hiszpanii zrealizowanych dla zarządów polskich
+              firm
+            </p>
+          </div>
+          <div>
+            <div class="h-display text-6xl text-gold">8 lat</div>
+            <p class="mt-3 text-white/70">
+              Najdłuższa ciągła współpraca doradcza z jednym klientem, od etapu startupu po
+              dojrzałą organizację
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-16 grid gap-6 md:grid-cols-2">
+          <figure class="rounded-2xl border border-white/10 bg-white/5 p-8">
+            <blockquote class="font-serif text-xl italic leading-snug">
+              „Małgorzata weszła do naszej firmy w momencie, w którym mieliśmy parkować zarząd na
+              rok. Wyszliśmy z tego procesu mocniejsi, niż byliśmy kiedykolwiek”.
+            </blockquote>
+            <figcaption class="mt-5 text-xs uppercase tracking-widest text-white/55">
+              CEO, firma produkcyjna z Małopolski
+            </figcaption>
+          </figure>
+          <figure class="rounded-2xl border border-white/10 bg-white/5 p-8">
+            <blockquote class="font-serif text-xl italic leading-snug">
+              „Pierwszy raz w karierze ktoś nie próbował mnie naprawiać. To zmieniło wszystko, czego
+              uczyłam się przez dekadę”.
+            </blockquote>
+            <figcaption class="mt-5 text-xs uppercase tracking-widest text-white/55">
+              Dyrektor HR, korporacja FMCG
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== POD PARASOLEM OG ============================== -->
+    <section class="bg-beige py-28">
+      <div class="mx-auto max-w-7xl px-6 lg:px-12">
+        <div class="grid gap-12 lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            <p class="caption">07 / Open Global</p>
+            <h2 class="h-display mt-4 text-[clamp(2rem,4vw,3.4rem)] text-navy-dark">
+              Dlaczego pod <span class="italic text-gold">parasolem OG</span>
+            </h2>
+          </div>
+          <div class="space-y-5 text-navy/85 lg:col-span-7">
+            <p>
+              Nie działam jako niezależny trener. Pracuję w ramach zespołu Open Global, firmy
+              szkoleniowo-doradczej, która zapewnia kompleksową obsługę operacyjną każdej
+              współpracy.
+            </p>
+            <p class="font-medium text-navy-dark">
+              Umowa, fakturowanie, kontakt operacyjny i logistyka leżą po stronie Open Global. Moja
+              uwaga w całości pozostaje przy pracy merytorycznej z Tobą i Twoim zespołem.
+            </p>
+            <p>
+              Otrzymujesz jakość pracy indywidualnego eksperta i stabilność procesu, jaką zapewnia
+              zorganizowana firma. Pełna odpowiedzialność operacyjna po stronie Open Global, pełne
+              zaangażowanie merytoryczne po mojej.
+            </p>
+            <a
+              href="https://openglobal.pl"
+              target="_blank"
+              rel="noopener"
+              class="mt-4 inline-flex items-center gap-3 border-b border-gold pb-1 text-sm font-semibold text-navy-dark transition hover:text-gold"
+            >
+              Poznaj Open Global
+              <span aria-hidden>→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== KONTAKT ============================== -->
+    <section id="kontakt" class="relative overflow-hidden bg-navy-dark py-32 text-white">
+      <div
+        class="absolute -top-24 -left-24 h-80 w-80 rounded-full bg-gold/20 blur-3xl"
+        aria-hidden
+      ></div>
+      <div
+        class="absolute -bottom-32 right-0 h-96 w-96 rounded-full bg-white/5 blur-3xl"
+        aria-hidden
+      ></div>
+      <div class="relative mx-auto max-w-5xl px-6 text-center lg:px-12">
+        <p class="caption">08 / Kontakt</p>
+        <h2 class="h-display mt-6 text-[clamp(2.4rem,5vw,4.4rem)] text-white">
+          Masz temat, <br /><span class="italic text-gold">w którym mogę być pomocna?</span>
+        </h2>
+        <p class="mx-auto mt-8 max-w-2xl text-lg text-white/70">
+          Opisz krótko wyzwanie, z którym pracujesz. Zespół Open Global skontaktuje się z Tobą,
+          omówimy zakres i wspólnie dobierzemy odpowiedni format współpracy
+        </p>
+
+        <div class="mt-12 flex flex-wrap items-center justify-center gap-4">
+          <a
+            href="mailto:kontakt@openglobal.pl?subject=Zapytanie o pracę z Małgorzatą Jochaniak"
+            class="rounded-full bg-gold px-8 py-4 font-semibold text-navy-dark transition hover:bg-gold-soft"
+            >Napisz do Open Global</a
+          >
+          <a
+            href="https://openglobal.pl"
+            target="_blank"
+            rel="noopener"
+            class="rounded-full border border-white/30 px-8 py-4 font-semibold text-white transition hover:border-gold hover:text-gold"
+            >openglobal.pl</a
+          >
+        </div>
+
+        <div
+          class="mx-auto mt-20 grid max-w-3xl grid-cols-1 gap-6 border-t border-white/15 pt-10 text-left text-sm text-white/65 sm:grid-cols-3"
+        >
+          <div>
+            <p class="font-mono text-xs text-gold">Kontakt operacyjny</p>
+            <p class="mt-2">Zespół Open Global</p>
+            <p>kontakt@openglobal.pl</p>
+          </div>
+          <div>
+            <p class="font-mono text-xs text-gold">Lokalizacja</p>
+            <p class="mt-2">Polska, Hiszpania,<br />pełny format zdalny</p>
+          </div>
+          <div>
+            <p class="font-mono text-xs text-gold">Formaty</p>
+            <p class="mt-2">Online, stacjonarnie,<br />warsztaty rezydencyjne</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FOOTER ============================== -->
+    <footer class="bg-navy-dark border-t border-white/10 py-10 text-white/55">
+      <div
+        class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 text-xs lg:px-12"
+      >
+        <div class="flex items-center gap-3">
+          <img src="og-logo-white.png" alt="Open Global" class="h-7 w-auto opacity-80" />
+          <span>Trener Open Global &nbsp;·&nbsp; profil eksperta</span>
+        </div>
+        <span>© Open Global &nbsp;·&nbsp; Twój niezależny doradca</span>
+      </div>
+    </footer>
+  </body>
+</html>
